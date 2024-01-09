@@ -1,0 +1,3 @@
+Welcome to the dik1o.github.io wiki!
+
+This is only helpful fastly for me to learn about how build 'Hexo' frame ...
